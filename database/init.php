@@ -1,16 +1,11 @@
 <?php
+$config = require __DIR__ . '/../app/config/config.php';
 
-$dbFile  = __DIR__ . '/database.sqlite';
-$sqlFile = __DIR__ . '/create_tables.sql';
+$pdo = new PDO($config['db_dsn']);
+$pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+$pdo->exec('PRAGMA foreign_keys = ON;');
 
-try {
-    $pdo = new PDO('sqlite:' . $dbFile);
-    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+$pdo->exec(file_get_contents(__DIR__ . '/create_tables.sql'));
+$pdo->exec(file_get_contents(__DIR__ . '/insert_data.sql'));
 
-    $sql = file_get_contents($sqlFile);
-    $pdo->exec($sql);
-
-    echo "Base de données créée avec succès : $dbFile\n";
-} catch (PDOException $e) {
-    echo "Erreur : " . $e->getMessage() . "\n";
-}
+echo "Base créée et données insérées.\n";
