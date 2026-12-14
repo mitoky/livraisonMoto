@@ -29,9 +29,9 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
+| 0. Préparation | 3/ 6 |
+| 1. Conception de la base | 3/ 8 |
+| 2. Jeu de données de test | 1/ 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | / 5 |
@@ -56,9 +56,9 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
+| [x] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
+| [X] | Modèle logique de données (MLD) rédigé | | À faire | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
 | [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
@@ -71,7 +71,7 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
+| [x] | Script `insert_data.sql` créé | | À faire | |
 | [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
 | [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
 | [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
