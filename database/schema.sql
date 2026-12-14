@@ -1,28 +1,28 @@
 PRAGMA foreign_keys = ON;
 
 create table moto (
-    id INT primary key autoincrement,
+    id INT primary key autoin_crement,
     immatriculation text not null unique,
     versement_minimum real not null,
 );
 
 create table livreur (
-    id INT primary key autoincrement,
+    id INT primary key autoin_crement,
     nom text not null,
 );
 
 create table depot (
-    id INT primary key autoincrement,
+    id INT primary key autoin_crement,
     nom text not null,
 );
 
 create table zone (
-    id INT primary key autoincrement,
+    id INT primary key autoin_crement,
     nom text not null,
 );
 
 create table trajet (
-    id INT primary key autoincrement,
+    id INT primary key autoin_crement,
     id_depot INT not null,
     id_zone INT not null,
     distance real not null,
@@ -31,7 +31,7 @@ create table trajet (
 );
 
 create table tournee (
-    id INT primary key autoincrement,
+    id INT primary key autoin_crement,
     id_livreur INT not null,
     id_moto INT not null,
     id_trajet INT not null,
@@ -43,13 +43,13 @@ create table tournee (
 );
 
 create table panne (
-    id INT primary key autoincrement,
+    id INT primary key autoin_crement,
     date_debut date not null,
     date_fin date not null,
 );
 
 create table parametre_salaire (
-    id INT primary key autoincrement,
+    id INT primary key autoin_crement,
     pourcentage_base real not null,
     pourcetange_haute real not null,
     date_debut_validite date not null,
