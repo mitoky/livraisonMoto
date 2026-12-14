@@ -22,7 +22,7 @@
 | Étudiant 2 : numéro étudiant      | ETU004669                               |
 | Étudiant 2 : user Git             | mitoky                                  |
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL                                   |
-| Lien du dépôt Git                 | https://github.com/mitoky/livraisonMoto |
+| Lien du dépôt Git                 | https://github.com/mitoky/livraisonMoto.git |
 | Date de dernière mise à jour      | 14/12/2026                              |
 
 ## Avancement global
